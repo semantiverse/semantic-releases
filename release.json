@@ -1,9 +1,9 @@
 {
-  "version": "0.0.14",
+  "version": "0.0.15",
   "archives": {
     "x86_64-linux": {
-      "name": "semantic-v0.0.14-x86_64-unknown-linux-gnu.tar.gz",
-      "hash": "sha256-EkjCpEPZfgTZ5iCV34UXouS3hU1ktS1jqJbmGzQgXIQ="
+      "name": "semantic-v0.0.15-x86_64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256-U+g2JeirRUw9D+SJDckXW8oa7yCct/X/kKIvPIA6S7I="
     }
   }
 }
