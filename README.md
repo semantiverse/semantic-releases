@@ -27,6 +27,26 @@ The asset pattern selects the application archive, which includes the sandbox
 helper and license notices. Current releases provide Linux x86_64 binaries;
 the same runtime requirements below apply when installing with mise.
 
+## Install with Nix
+
+The flake packages the prebuilt binaries of the latest stable release. It supports
+the systems listed in [`release.json`](release.json), currently Linux x86_64:
+
+```sh
+nix run github:semantiverse/semantic-releases -- --version
+nix profile install github:semantiverse/semantic-releases
+```
+
+As a flake input, use `packages.<system>.semantic` or `overlays.default`:
+
+```nix
+inputs.semantic.url = "github:semantiverse/semantic-releases";
+```
+
+Releases after v0.0.14 can be pinned by tag, for example
+`github:semantiverse/semantic-releases/v<VERSION>`. The release script updates
+`release.json` with each stable release; do not edit it by hand.
+
 ## Install and verify
 
 Download the binary archive for your platform and `SHA256SUMS` from the same release.
@@ -51,5 +71,5 @@ checked with SHA-256 before publication. The archive's `build-info.json` and
 `semantic --version` identify the actual source commit used for the build.
 
 Tags here refer to this repository's own history. GitHub's automatic **Source code**
-archives contain this mirror's README, not application source or binaries.
+archives contain this mirror's README and Nix flake, not application source or binaries.
 Download the explicitly uploaded binary assets instead.
