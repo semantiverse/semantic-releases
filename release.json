@@ -1,12 +1,12 @@
 {
-  "version": "0.0.17",
+  "version": "0.0.18",
   "archives": {
     "x86_64-linux": {
-      "name": "semantic-v0.0.17-x86_64-unknown-linux-gnu.tar.gz",
-      "hash": "sha256-Q6w4WXg+9HEn41+lTmga5g6KF+YgveOkGRvftaHW5VE=",
+      "name": "semantic-v0.0.18-x86_64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256-VLT1PjobEHpRSgdNjBv8jkSIbkMBTvG2xqTNmYGhR1Y=",
       "helper": {
-        "name": "semantic-sandbox-helper-v0.0.17-x86_64-unknown-linux-musl",
-        "hash": "sha256-FgY45ol6OcX4M+z0VrUPm5ESsOJHZxm2/0p/X0l9SWE="
+        "name": "semantic-sandbox-helper-v0.0.18-x86_64-unknown-linux-musl",
+        "hash": "sha256-JH9pfTINoAB6/5lLAXXwzIdgdwT6661xCI/s8D/N7+o="
       }
     }
   }
